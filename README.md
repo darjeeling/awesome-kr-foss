@@ -84,6 +84,7 @@ Inspired by [awesome-tw-foss](https://github.com/tjwei/awesome-tw-foss).
 - [vim-plug](https://github.com/junegunn/vim-plug) — Minimalist Vim plugin manager. (junegunn Choi)
 - [fzf.vim](https://github.com/junegunn/fzf.vim) — fzf-based fuzzy-search commands and mappings for Vim. (junegunn Choi)
 - [goyo.vim](https://github.com/junegunn/goyo.vim) — Distraction-free writing in Vim. (junegunn Choi)
+- [Corvus](https://github.com/corvus-gateway/corvus) — Self-hosted reverse proxy with a built-in WAF, automatic IP bans, rate limits and a web console, in one Docker container. (moonjikwang)
 
 ## Fonts
 
