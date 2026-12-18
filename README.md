@@ -34,6 +34,7 @@ Inspired by [awesome-tw-foss](https://github.com/tjwei/awesome-tw-foss).
 - [buffalo](https://github.com/kakao/buffalo) — Scalable library for matrix factorization and approximate nearest neighbor search for recommender systems. (Kakao)
 - [n2](https://github.com/kakao/n2) — Lightweight approximate nearest neighbor library with Python bindings. (Kakao)
 - [plate](https://github.com/Plate-Project/plate) — API documentation tool based on Markdown using Python.
+- [DatumGuard](https://github.com/tjwnsdhfz/datumguard) — Python tools for generating DXF drawings and checking their geometry against design requirements.
 
 ## Java
 
